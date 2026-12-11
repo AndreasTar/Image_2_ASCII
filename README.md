@@ -347,3 +347,7 @@ You will also be added into my **Donation List** for everyone to see! (still in 
 (In case you choose to not have your username publicly displayed in the list mentioned above, please email me explicitly saying so in the email address linked in my profile, or saying so in the donation message.)
 
 [<img src="https://ko-fi.com/img/githubbutton_sm.svg" alt= "ko-fi" width="400">](https://ko-fi.com/R6R7ZBM56)
+
+## Disclaimer about AI usage
+
+The GUI version of this program, and some bottlenecks of the main system, were implemented with help from Claude AI, which is also the reason you can see the profile on the Contributors list. While the original pre-1.0 versions were made purely by hand, with no AI code whatsoever, I decided to use AI to help me progress this further. In hindsight, I shouldn't have done so, and instead I should take the time to improve the code on my own. I do not agree with this type of AI usage, replacing personal effort basically, and I will not be implementing anything with AI in the future. AI is a tool, not a replacement, and it should be used as such.
